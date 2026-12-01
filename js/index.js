@@ -393,7 +393,9 @@ document.addEventListener('DOMContentLoaded', () => {
             { type: 'image', src: 'assets/img2.jpeg', label: '🩷' },
             { type: 'image', src: 'assets/img3.jpeg', label: '🩷' },
             { type: 'image', src: 'assets/img4.jpeg', label: '🩷' },
-            { type: 'image', src: 'assets/img5.jpeg', label: '🩷' }
+            { type: 'image', src: 'assets/img5.jpeg', label: '🩷' },
+            { type: 'image', src: 'assets/img6.jpeg', label: '🩷' },
+            { type: 'image', src: 'assets/img7.jpeg', label: '🩷' }
         ];
 
         media.forEach((item, idx) => {
@@ -677,8 +679,8 @@ document.addEventListener('DOMContentLoaded', () => {
         triggerBurst(clientX, clientY, 55, 'star');
 
         setTimeout(() => {
-            cakeTitle.textContent = '快许个生日愿望吧';
-            cakeSub.textContent = '宝贝真棒 ! ❤️';
+            cakeTitle.textContent = 'Ayo buat permohonan ulang tahun!';
+            cakeSub.textContent = 'Hebat sekali sayang! ❤️';
             btnCakeNext.classList.remove('btn--hidden');
             btnCakeNext.classList.add('btn--visible');
         }, 800);
