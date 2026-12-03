@@ -703,7 +703,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let ytPlayer = null;
     let ytReady = false;
     let isMusicPlaying = false;
-    const YOUTUBE_VIDEO_ID = 'awWKxGftWh4';
+    const YOUTUBE_VIDEO_ID = 'dFp_b5DPIIo';
 
     // Load YouTube IFrame API asynchronous
     const tag = document.createElement('script');
