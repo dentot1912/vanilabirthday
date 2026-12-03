@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
         giftOpen: false,
         audio: document.getElementById('bg-music')
     };
-    const TOTAL = 6;
+    const TOTAL = 5;
 
     /* ─── Sections & Dots Progress ────────────────────────────────────────── */
     const sections = Array.from(document.querySelectorAll('.section'));
@@ -30,8 +30,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Scroll section back to top on navigate
         sections[idx]?.scrollTo({ top: 0, behavior: 'instant' });
-
-        if (idx === 2) initPolaroidStack();
     };
 
     dots.forEach(dot => dot.addEventListener('click', () => {
@@ -580,9 +578,12 @@ document.addEventListener('DOMContentLoaded', () => {
         card.addEventListener('pointercancel', onPointerUp);
     };
 
-    document.getElementById('btn-gallery-next').addEventListener('click', () => {
-        goTo(3);
-    });
+    const btnGalleryNext = document.getElementById('btn-gallery-next');
+    if (btnGalleryNext) {
+        btnGalleryNext.addEventListener('click', () => {
+            goTo(2);
+        });
+    }
 
     /* ─── Section 3: Magical Cake cutting ─────────────────────────────────── */
     const cutZone = document.getElementById('cut-zone');
@@ -694,7 +695,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('touchend', endCut);
 
     btnCakeNext.addEventListener('click', () => {
-        goTo(4);
+        goTo(3);
     });
 
     /* ─── Music Player (YouTube IFrame API with Local Audio Fallback) ────── */
@@ -935,7 +936,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     document.getElementById('btn-to-gift').addEventListener('click', () => {
-        goTo(5);
+        goTo(4);
     });
 
     /* ─── Section 5: Premium Gift Box & 3D Tilt ───────────────────────────── */
