@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
             this.speed = 0.5 + Math.random() * 1.2;
             this.drift = (Math.random() - 0.5) * 0.4;
             this.alpha = 0.15 + Math.random() * 0.25;
-            this.color = ['#ffd6eb', '#ff80b3', '#ffe6f0', '#ff4d94'][Math.floor(Math.random() * 4)];
+            this.color = ['#e9d5ff', '#c084fc', '#f3e8ff', '#a855f7'][Math.floor(Math.random() * 4)];
         }
 
         draw() {
@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const triggerBurst = (x, y, count = 30, type = 'spark') => {
-        const colors = ['#ff4d94', '#ff80b3', '#ffd6eb', '#ffeb99', '#ffffff'];
+        const colors = ['#a855f7', '#c084fc', '#e9d5ff', '#ffeb99', '#ffffff'];
         for (let i = 0; i < count; i++) {
             const color = colors[Math.floor(Math.random() * colors.length)];
             particles.push(new Particle(x, y, color, type));
